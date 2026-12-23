@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scoop &amp; Smile | Ice Cream Shop</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    html{scroll-behavior:smooth}
+    body{background:#fff8f5;color:#49343e;line-height:1.6}
+    header{background:#ffd6e2;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    header h2{color:#b94d76;font-size:27px}
+    nav{display:flex;gap:18px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:#49343e;font-weight:bold}
+    nav a:hover{color:#e45b91}
+    .hero{min-height:490px;display:flex;align-items:center;justify-content:space-around;gap:35px;padding:55px 8%;flex-wrap:wrap;background:#ffe9ed}
+    .hero-content{max-width:510px}
+    .hero h1{font-size:clamp(2.3rem,5vw,3.5rem);line-height:1.15;color:#b94d76;margin-bottom:18px}
+    .hero p{font-size:1.15rem;margin-bottom:24px}
+    .hero img{width:min(390px,100%);height:330px;object-fit:cover;border-radius:28px}
+    .btn{display:inline-block;background:#e875a0;color:white;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+    .btn:hover{background:#bd4e79}
+    section{padding:60px 8%;text-align:center}
+    section h2{color:#b94d76;font-size:2rem;margin-bottom:28px}
+    .flavours{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:24px}
+    .card{background:white;padding:16px;border-radius:20px;box-shadow:0 5px 18px #eacbd4;transition:transform .25s}
+    .card:hover{transform:translateY(-7px)}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:14px}
+    .card h3{margin:12px 0 5px;color:#b94d76}
+    .price{color:#e875a0;font-weight:bold;margin-top:8px}
+    .about,.offers{padding:38px;border-radius:24px;line-height:1.8}
+    .about{background:#fce3ec}
+    .offers{background:#fff0d9}
+    .reviews{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+    .review{background:white;padding:24px;border-radius:16px;max-width:300px;box-shadow:0 5px 15px #eacbd4}
+    .review h3{margin-bottom:10px}
+    footer{background:#ffd6e2;padding:30px 8%;text-align:center;line-height:2}
+    footer h2{color:#b94d76}
+    @media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center;gap:12px}.hero{text-align:center}.hero img{height:260px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h2>🍦 Scoop &amp; Smile</h2>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#flavours">Flavours</a><a href="#about">About</a><a href="#offers">Offers</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-content">
+        <h1>Happiness Comes in Every Scoop!</h1>
+        <p>Discover your favourite flavours and make every moment sweeter.</p>
+        <a href="#flavours" class="btn">Explore Flavours</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=900" alt="Delicious ice cream scoops">
+    </div>
+
+    <section id="flavours">
+      <h2>Our Delicious Flavours 🍨</h2>
+      <div class="flavours">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600" alt="Chocolate ice cream">
+          <h3>Chocolate</h3><p>Rich and creamy chocolate delight.</p><p class="price">₹80</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=600" alt="Vanilla ice cream">
+          <h3>Vanilla</h3><p>Classic creamy vanilla happiness.</p><p class="price">₹60</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600" alt="Strawberry ice cream">
+          <h3>Strawberry</h3><p>Sweet and fruity strawberry flavour.</p><p class="price">₹70</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=600" alt="Mango ice cream">
+          <h3>Mango</h3><p>Fresh tropical mango goodness.</p><p class="price">₹75</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <h2>About Us 💗</h2>
+        <p>Welcome to Scoop &amp; Smile! We believe every scoop brings happiness. We serve delicious, creamy and colourful ice creams made to brighten your day. Visit us and enjoy your favourite flavour!</p>
+      </div>
+    </section>
+
+    <section id="offers">
+      <div class="offers">
+        <h2>Special Offers 🎉</h2>
+        <h3>Buy 2 Scoops and Get 1 Scoop FREE!</h3>
+        <p>Make your day sweeter with our special offer.</p><br>
+        <a href="#contact" class="btn">Visit Us</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>What Our Customers Say 💕</h2>
+      <div class="reviews">
+        <article class="review"><h3>⭐⭐⭐⭐⭐</h3><p>“Amazing taste! My favourite ice cream shop.”</p><strong>— Priya</strong></article>
+        <article class="review"><h3>⭐⭐⭐⭐⭐</h3><p>“Loved the chocolate flavour. So creamy!”</p><strong>— Rahul</strong></article>
+        <article class="review"><h3>⭐⭐⭐⭐⭐</h3><p>“Beautiful place and delicious ice creams.”</p><strong>— Anu</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>🍦 Scoop &amp; Smile</h2>
+    <p>📍 Your City, Tamil Nadu</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉️ scoopandsmile@example.com</p>
+    <p>Instagram: @scoopandsmile</p>
+    <p>© 2026 Scoop &amp; Smile. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
